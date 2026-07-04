@@ -1,0 +1,39 @@
+{
+  "features": [
+    "income",
+    "loan_amount",
+    "tenure",
+    "interest_rate",
+    "age",
+    "dti",
+    "emi_delay_days",
+    "utilization",
+    "partial_payments",
+    "balance_volatility",
+    "dpd",
+    "emi_delay_days_delta",
+    "emi_delay_days_trend3",
+    "utilization_delta",
+    "utilization_trend3",
+    "dpd_delta",
+    "dpd_trend3"
+  ],
+  "bands": {
+    "monitor": 0.3,
+    "watch": 0.55,
+    "act": 0.75
+  },
+  "base_rate": 0.0377,
+  "metrics": {
+    "auc": 0.804,
+    "average_precision": 0.294,
+    "precision@0.5": 0.324,
+    "recall@0.5": 0.355,
+    "precision@50": 0.7,
+    "precision@100": 0.53,
+    "precision@200": 0.39,
+    "test_positive_rate": 0.036,
+    "n_train": 25850,
+    "n_test": 8602
+  }
+}

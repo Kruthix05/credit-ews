@@ -1,0 +1,7 @@
+Borrowers: 3000   Months: 12   Rows: 36000
+Ever-default borrowers: 477 (15.9%)
+Positive early-warning labels (all months): 1300
+'Now' (month 11) live accounts: 2658
+  of which truly heading to default in 90d: 135
+Default rate by group: A=3.4%, B=4.0%
+Saved -> /mnt/user-data/outputs/credit-ews/data/panel.csv
